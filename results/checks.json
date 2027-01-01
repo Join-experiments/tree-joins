@@ -1,0 +1,92 @@
+{
+  "audit_small": {
+    "catalogs": 7757,
+    "maps": 108329,
+    "supports": 47210,
+    "empty": 5820,
+    "haszero": 7603,
+    "positive_b_with_zero": 1783,
+    "support_runs": 11631,
+    "gap": 947,
+    "positive_runs": 2526
+  },
+  "certificates": {
+    "STATS-CEB": {
+      "primal": 525,
+      "tight_duals": 504,
+      "dual": 518,
+      "implicit_cells": 1436279674,
+      "equal": 511,
+      "elementary": 7,
+      "fit_witness": 231,
+      "overflow_certificate": 69
+    },
+    "JOB-light": {
+      "primal": 21,
+      "tight_duals": 21,
+      "dual": 21,
+      "implicit_cells": 430057400,
+      "equal": 21
+    }
+  },
+  "compare": {
+    "catalogs": 1800,
+    "total_root_streams": 143478,
+    "max_nodes": 22,
+    "attainable_cardinalities": 25008,
+    "positive": 854,
+    "nonempty_with_zero_degrees": 353,
+    "cube_nonempty": 1466,
+    "cube": 4828,
+    "additive_nonempty": 1023,
+    "additive": 3416,
+    "zero": 593
+  },
+  "interpolate_check": {
+    "small_range": {
+      "evaluations": 26085,
+      "cancelled_coefficients": 1,
+      "false_negative_decisions": 0,
+      "feasible_decisions": 24,
+      "graphs": 34,
+      "coefficients": 135,
+      "nonzero": 32
+    },
+    "wide_range": {
+      "evaluations": 26085,
+      "cancelled_coefficients": 0,
+      "false_negative_decisions": 0,
+      "feasible_decisions": 24,
+      "graphs": 34,
+      "coefficients": 135,
+      "nonzero": 33
+    }
+  },
+  "pf_small": {
+    "graphs": 920,
+    "no": 560,
+    "options": 147924,
+    "yes": 559,
+    "instances": 420,
+    "exceptional_branches": 6
+  },
+  "structural": {
+    "prefix_catalogs": 961,
+    "unattainable": 367,
+    "bridge_pairs": 5340
+  },
+  "ethcheck": {
+    "schedules_instances": 26,
+    "perfect": 18,
+    "triples_of_lists": 104,
+    "alignments": 715313,
+    "backward": 481944,
+    "hot_examples": 23
+  },
+  "wires": {
+    "candidate_fills": 1452078,
+    "assignments": 5256,
+    "formulas": 27,
+    "templates": 1458
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "name": "stats_CEB_sub_queries_bayescard.txt",
+    "sha": "71e1ad62358bb4f8827ede26f8568e96ec0906c8",
+    "download_url": "https://raw.githubusercontent.com/Nathaniel-Han/End-to-End-CardEst-Benchmark/670cb8d4bf4cbfa32f94fdf17f33973d3fd67d1b/workloads/stats_CEB/sub_plan_queries/estimates/stats_CEB_sub_queries_bayescard.txt"
+  },
+  {
+    "name": "stats_CEB_sub_queries_deepdb.txt",
+    "sha": "e70876fa96d66bf5a077ad45b9a6c6fa08146623",
+    "download_url": "https://raw.githubusercontent.com/Nathaniel-Han/End-to-End-CardEst-Benchmark/670cb8d4bf4cbfa32f94fdf17f33973d3fd67d1b/workloads/stats_CEB/sub_plan_queries/estimates/stats_CEB_sub_queries_deepdb.txt"
+  },
+  {
+    "name": "stats_CEB_sub_queries_flat.txt",
+    "sha": "1a218eccb394f2de4c8444d285b054539e8a1344",
+    "download_url": "https://raw.githubusercontent.com/Nathaniel-Han/End-to-End-CardEst-Benchmark/670cb8d4bf4cbfa32f94fdf17f33973d3fd67d1b/workloads/stats_CEB/sub_plan_queries/estimates/stats_CEB_sub_queries_flat.txt"
+  },
+  {
+    "name": "stats_CEB_sub_queries_neurocard.txt",
+    "sha": "5f482c07abbc9796064ce58d3bd6a3db537834d6",
+    "download_url": "https://raw.githubusercontent.com/Nathaniel-Han/End-to-End-CardEst-Benchmark/670cb8d4bf4cbfa32f94fdf17f33973d3fd67d1b/workloads/stats_CEB/sub_plan_queries/estimates/stats_CEB_sub_queries_neurocard.txt"
+  }
+]

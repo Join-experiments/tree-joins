@@ -1,0 +1,68 @@
+{
+  "full": {
+    "count": 79,
+    "exact": 76,
+    "strict": 78,
+    "strict_exact": 75,
+    "strict10": 2,
+    "median_factor": 1.006781154399376,
+    "max_factor": 1.1133663366336635,
+    "dyadic": 4,
+    "pair_improved": 79,
+    "greedy_beaten": 74,
+    "small_q": 1,
+    "worst_remaining": 1.0031827193166458
+  },
+  "sub": {
+    "count": 611,
+    "exact": 595,
+    "strict": 603,
+    "strict_exact": 587,
+    "strict10": 18,
+    "median_factor": 1.0105949996769816,
+    "max_factor": 1.1834320573936847,
+    "dyadic": 28,
+    "pair_improved": 610,
+    "greedy_beaten": 567,
+    "small_q": 2,
+    "worst_remaining": 1.0047680841648892
+  },
+  "distinct": {
+    "count": 525,
+    "exact": 511,
+    "strict": 517,
+    "strict_exact": 503,
+    "strict10": 17,
+    "median_factor": 1.0106640447738617,
+    "max_factor": 1.1834320573936847,
+    "dyadic": 27,
+    "pair_improved": 524,
+    "greedy_beaten": 485,
+    "small_q": 2,
+    "worst_remaining": 1.0047680841648892
+  },
+  "models": {
+    "bayescard": [
+      109,
+      112
+    ],
+    "flat": [
+      98,
+      103
+    ],
+    "deepdb": [
+      113,
+      114
+    ],
+    "neurocard": [
+      0,
+      0
+    ]
+  },
+  "new_conflicts": [
+    9,
+    9,
+    7,
+    2
+  ]
+}
